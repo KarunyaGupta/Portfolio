@@ -27,7 +27,7 @@ const quickLinks = [
 
 const highlights = [
   { label: 'Location', value: 'Mandi, Himachal Pradesh' },
-  { label: 'Expertise', value: 'Python · Power BI · Analytics' },
+  { label: 'Expertise', value: 'Python · Databricks · Power BI · SQL' },
 ]
 
 const stats = [

@@ -41,32 +41,24 @@ const TIMELINE = [
         start: '2026-03-08',
         end: 'Present',
         desc: [
-          'Analyzed large datasets using SQL to derive actionable business insights for product improvement.',
-          'Contributed to data automation processes, enhancing reporting efficiency and accuracy.',
-          'Supported digital communication initiatives to boost post-order customer engagement.',
+          'Building an in-house influencer platform across onboarding, operations, finance, and budgets to centralize workflows and reporting.',
+          'Evaluated WhatsApp and AI-powered IVR retention experiments: conversion rose from 3.0% to 4.5% (+50%) at ₹25-30 per transaction, with targeting for 5,000+ orders per day.',
+          'Automated CX, chatbot, refund, and RTO reporting; analyzed NDR/fake-attempt workflows and SHIELD signals across 1.4M IDs (9,864 flagged), supporting a 1.2% RTO improvement and CSAT growth from 45.3% to 67% MTD.',
         ],
-        skills: ['Product Analytics', 'Cross-functional Collaboration','SQL', 'Python', 'Data Visualization'],
+        skills: ['Product Analytics', 'AI Automation', 'Workflow Automation', 'SQL', 'Data Visualization'],
       }
     ],
   },
   {
     org: 'IEEE-CIET Student Branch',
     orgLogo: 'logos/ieeeciet.webp',
-    orgMeta: { type: 'Full-time', start: '2023-09-01', end: 'Present' },
+    orgMeta: { type: 'Full-time', start: '2023-09-01', end: '2026-12-31' },
     orgLoc: 'On-site',
     roles: [
       {
-        title: 'Mentor',
-        start: '2026-07-01',
-        end: 'Present',
-        desc: 'Guiding and mentoring a team of 150+ students in organizing and executing successful events, fostering leadership skills and promoting active participation within the IEEE-CIET community.',
-        skills: ['Mentorship', 'Leadership Development', 'Event Management'],
-
-      },
-      {
-        title: 'WIE Chairperson',
+        title: 'Chairperson',
         start: '2025-07-01',
-        end: 'Present',
+        end: '2026-12-31',
         loc: 'Chitkara University',
         skills: ['Team Management', 'Leadership Development', 'Event Planning', 'Event Management'],
         img: 'certs/LOA_Chair.jpg',
@@ -254,7 +246,7 @@ export default function Experience() {
                   {org.orgMeta.start && org.orgMeta.end && (
                     <div className="timeline-org-meta">
                       {new Date(org.orgMeta.start).toLocaleString('default', { month: 'short', year: 'numeric' })}
-                      {' – '}
+                      {' - '}
                       {org.orgMeta.end === 'Present'
                         ? 'Present'
                         : new Date(org.orgMeta.end).toLocaleString('default', { month: 'short', year: 'numeric' })}
@@ -345,7 +337,7 @@ export default function Experience() {
                         {role.start && role.end ? (
                           <>
                             {new Date(role.start).toLocaleString('default', { month: 'short', year: 'numeric' })}
-                            {' – '}
+                            {' - '}
                             {role.end === 'Present'
                               ? 'Present'
                               : new Date(role.end).toLocaleString('default', { month: 'short', year: 'numeric' })}

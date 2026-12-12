@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import '../components/CSS/WhyMe.css';
 import photo from '../assets/photo.webp';
 
@@ -24,9 +25,9 @@ const WhyMe = () => {
           <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <i className="fab fa-github"></i>
           </a>
-          <a href="#" aria-label="Message">
+          <Link to="/contact" aria-label="Message">
             <i className="fas fa-comment"></i>
-          </a>
+          </Link>
         </div>
       </div>
     </div>

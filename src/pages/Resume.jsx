@@ -184,9 +184,9 @@ export default function Resume() {
           </h4>
           <ul style={{ listStyle: "none", padding: 0, margin: 0, lineHeight: 1.8 }}>
             <li>
-              <strong>B.E. Computer Science and Engineering</strong> - Chitkara University, 2023–Present <br />
+              <strong>B.E. Computer Science and Engineering</strong> - Chitkara University, 2023-Present <br />
               <span style={{ color: "var(--accent-2)", fontSize: "0.89em"}}>Specialization: Financial Technology (FinTech)</span><br />
-              <span style={{ color: "#aaa" }}>GPA: 9.2</span>
+              <span style={{ color: "#aaa" }}>GPA: 9.07</span>
             </li>
             <li style={{ marginTop: 8 }}>
               <strong>12th Board - Lord's Convent School</strong> (Himachal Pradesh Board, 2023) <br />
@@ -248,7 +248,7 @@ export default function Resume() {
             <li style={{ marginTop: 8 }}>• <b>Amar Ujala Excellence Award</b> (2023)</li>
             <li style={{ marginTop: 8 }}>• <b>Chairperson</b> - IEEE-CIET WIE Student Affinity Group</li>
             {/* <li style={{ marginTop: 8 }}>• <b>Successfully organized National level hackathons</b> - HACK INDIA</li> */}
-            <li style={{ marginTop: 8 }}>• <b>300+ LeetCode Questions</b> solved</li>
+            <li style={{ marginTop: 8 }}>• <b>350+ LeetCode Questions</b> solved</li>
             <li style={{ marginTop: 8 }}>• <b>Meta Certified Data Analyst</b> (2025)</li>
             <li style={{ marginTop: 8 }}>• <b>Power BI Data Analytics Certification with ChatGPT</b></li>
           </ul>

@@ -29,22 +29,18 @@ const IMAGES = {
     {
       id: 1,
       caption: "I am deeply honored and thrilled to announce my appointment as the Chairperson of the IEEE-CIET Student Branch at Chitkara University for the academic year 2025-26. This esteemed position is a recognition of the collective hard work, dedication, and collaborative spirit that defines our branch. I am eager to lead our dedicated team, guiding impactful initiatives that will continue to advance the mission and vision of IEEE WIE within our university community.",
-      photos: ["/gallery/Chair2.webp"],
     },
     {
       id: 2,
       caption: "I have been selected as the IEEEXtreme 19.0 Student Ambassador for the IEEE-CIET Student Branch! This incredible opportunity allows me to proudly represent our branch on a global stage by promoting IEEEXtreme, the highly prestigious international 24-hour coding competition.",
-      photos: ["/gallery/ieeeXtreme.webp"],
     },
     {
       id: 2,
       caption: "\"Automatic Car Wash System\" - Our 1st Prize Winner! This is the innovative project model that clinched the top spot at DICE TECHNOVISION 2.0. A testament to teamwork and technical ingenuity!",
-      photos: ["/gallery/DICE.webp"],
     },
     {
       id: 2,
       caption: "\"E-Waste Creations\" - Our 1st Prize Innovation! This gallery showcases the unique creations- like photo frames and décor- made from repurposed e-waste for the National Science Day 2024 Carnival. A powerful display of creativity, sustainability, and commitment to a Viksit Bharat!",
-      photos: ["/gallery/Carnival2.webp"],
     },
   ],
 };
@@ -192,23 +188,25 @@ export default function Gallery() {
                   {isAchievements ? `Achievement #${postIdx + 1}` : `Story #${postIdx + 1}`}
                 </div>
                 <p className="caption" style={{ textAlign: "left" }}>{post.caption}</p>
-                <div
-                  className={`photo-grid ${
-                    post.photos.length > 1 ? "multi" : "single"
-                  }`}
-                >
-                  {post.photos.map((src, i) => (
-                    <motion.div
-                      key={i}
-                      className="photo-item"
-                      whileHover={{ scale: 1.05 }}
-                      transition={{ type: "spring", stiffness: 250 }}
-                      onClick={() => openZoom(post, i)}
-                    >
-                      <img src={src} alt="gallery" loading="lazy" decoding="async" />
-                    </motion.div>
-                  ))}
-                </div>
+                {post.photos?.length > 0 && (
+                  <div
+                    className={`photo-grid ${
+                      post.photos.length > 1 ? "multi" : "single"
+                    }`}
+                  >
+                    {post.photos.map((src, i) => (
+                      <motion.div
+                        key={i}
+                        className="photo-item"
+                        whileHover={{ scale: 1.05 }}
+                        transition={{ type: "spring", stiffness: 250 }}
+                        onClick={() => openZoom(post, i)}
+                      >
+                        <img src={src} alt="gallery" loading="lazy" decoding="async" />
+                      </motion.div>
+                    ))}
+                  </div>
+                )}
               </motion.div>
               {/* Divider for mobile only */}
               <div className="post-divider"></div>

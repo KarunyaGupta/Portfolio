@@ -5,20 +5,30 @@ import '../CSS/projects.css'
 import SectionHeading from '../components/SectionHeading'
 import { pageEntrance, reveal } from '../lib/motion'
 
+const hasLink = (link) => typeof link === 'string' && link.trim() !== '' && link.trim() !== '#'
+
 const PROJECTS = [
+	{
+		title: "📞 AI-Powered IVR Automation – Customer Win-Back & Abandoned Cart Recovery",
+		desc: "An end-to-end AI-powered voice automation system that automates customer targeting, cohort generation, IVR campaign execution, and conversion tracking for abandoned-cart recovery and customer win-back, scaling operations to 5,000+ orders per day.",
+		 tech: ["AI Automation", "Workflow Automation", "Customer Segmentation", "Product Analytics","SQL & Databricks"],
+		 live: '',
+		 code: '',
+		 category: 'Product',
+	},
 	{
 		title: "📣 Snapdeal's Influencer Hub - Influencer Management Platform",
 		desc: "A centralized influencer management platform that digitizes Snapdeal's end-to-end influencer workflow, replacing fragmented email-based communication with a structured system for influencer onboarding, campaign assignment, transaction tracking, payments, and stakeholder remarks.",
 		 tech: ["Product Management", "Workflow Automation", "Requirements Gathering", "Cross-functional Collaboration"],
-		 live: 'https://affiliate.snapdeal.com/',
-		 code: '#',
+		 live: '',
+		 code: '',
 		 category: 'Product',
 	},
 	{
 		title: '🤖 Code Review AI - Intelligent Code Analysis Tool',
 		desc: 'An AI-powered platform that reviews code in real-time and provides instant suggestions for improvement. It helps developers enhance performance, security, and code quality with smart, automated insights.',
 		tech: ['React', 'Vite', 'Express', 'Google Generative AI(Gemini)'],
-		live: '#',
+		live: '',
 		code: 'https://github.com/KarunyaGupta/CodeReview.ai',
         category: 'Development',
 	},
@@ -47,7 +57,7 @@ const PROJECTS = [
 		title: '💰 Loan Status Prediction',
 		desc: 'This is a Data Science and Machine Learning project aimed at building a classification model to predict whether a loan application will be approved or rejected based on applicant and loan attributes.',
 		tech: ['scikit-learn', 'Numpy', 'Pandas', 'Matplotlib'],
-		live: '#',
+		live: '',
 		code: 'https://github.com/KarunyaGupta/Loan-Prediction-Py',
         category: 'FinTech',
 	},
@@ -401,7 +411,7 @@ export default function Projects() {
 										   (p.tech.includes('PowerBI') && p.code && p.code.includes('drive.google.com')) ||
 										   p.title.includes('SkyMetrics') ||
 										   p.drive
-									   ) && (
+									   ) && (hasLink(p.drive) || hasLink(p.code)) && (
 										   <motion.a
 											   href={p.drive ? p.drive : (p.title.includes('SkyMetrics') ? 'https://drive.google.com/drive/folders/sky-metrics-drive-link' : p.code)}
 											   target="_blank"
@@ -429,7 +439,7 @@ export default function Projects() {
 									   )}
 									   {/* For Code Review AI, Loan Status Prediction, Social Media Analysis, Personal Expense Tracker, and Coffee Day, show Source instead of Live (but for Coffee Day, show both) */}
 									   {['Code Review AI', 'Loan Status Prediction', 'Social Media Analysis', 'Personal Expense Tracker', 'Coffee Day','MemeHub'].some(title => p.title.includes(title)) ? (
-										   p.code && p.code !== '#' && (
+										   hasLink(p.code) && (
 											   <motion.a
 												   href={p.code}
 												   target="_blank"
@@ -482,7 +492,7 @@ export default function Projects() {
 																						 >
 																							 <Github size={14} /> Source Code
 																						 </motion.a>
-																						 <motion.a
+																						 hasLink(p.live) && <motion.a
 																							 href={p.live}
 																							 target="_blank"
 																							 rel="noreferrer"
@@ -508,7 +518,7 @@ export default function Projects() {
 																						 </motion.a>
 																					 </>
 																				 ) : (
-																					 <motion.a
+																				     hasLink(p.live) && <motion.a
 																							 href={p.live}
 																							 target="_blank"
 																							 rel="noreferrer"
