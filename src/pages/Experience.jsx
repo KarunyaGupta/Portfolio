@@ -33,7 +33,7 @@ const TIMELINE = [
   {
     org: 'Snapdeal',
     orgLogo: 'logos/snapdeal.webp',
-    orgMeta: { type: 'Internship', start: '2026-03-08', end: 'Present' },
+    orgMeta: { type: 'Full Time', start: '2026-03-08', end: 'Present' },
     orgLoc: 'On-site',
     roles: [
       {

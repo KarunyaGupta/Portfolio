@@ -11,8 +11,8 @@ const EDUCATION = [
     title: "Bachelor of Engineering in Computer Science and Engineering",
     spec: "Specialization: Financial Technology (FinTech)",
     place: "Chitkara University Institute of Engineering and Technology — Rajpura, Punjab",
-    detail: "Final Year | GPA: 9.2",
-    period: "2023 – Present",
+    detail: "Final Year | GPA: 9.07",
+    period: "2023 – 2027",
   },
   {
     icon: FaGraduationCap,
